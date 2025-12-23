@@ -73,9 +73,6 @@ const onPhotoUploadError = (errors) => {
     --transition: all 0.2s ease;
 }
 
-/* Креативная типографика */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap');
-
 /* Основные стили */
 .profile-edit-wrapper {
     width: 100%;
